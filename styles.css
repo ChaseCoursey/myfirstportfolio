@@ -1,0 +1,13 @@
+/* CSS by Chase Coursey */
+/* Color Palette
+forest green= #59522D
+light beige= #BFAB99
+pale orange= #A66641
+desert clay= #A67360
+rusted brown= #8C513B
+*/
+
+/* GLOBAL (base) MOBILE FIRST */
+body {
+    background-color: #BFAB99;
+}
