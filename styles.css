@@ -1,8 +1,8 @@
 /* CSS by Chase Coursey */
 /* Color Palette
-forest green= #59522D
+dark green= #302D20
 light beige= #BFAB99
-pale orange= #A66641
+paper white= #FFFFFF
 desert clay= #A67360
 rusted brown= #8C513B
 */
@@ -10,4 +10,40 @@ rusted brown= #8C513B
 /* GLOBAL (base) MOBILE FIRST */
 body {
     background-color: #BFAB99;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.5;
+    color: #302D20;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1rem;
+}
+header, footer {
+    background-color: #8C513B;
+    color: white;
+    padding: 1rem;
+}
+nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+a {
+    color: #BFAB99;
+    text-decoration: none;
+    background-color: #302D20;
+    padding: 0.5rem;
+}
+a:hover {
+    background-color: #A67360;
+    color: #302D20
+}
+@media (min-width: 600px) {
+    nav ul {
+        flex-direction: row;
+    }
 }
